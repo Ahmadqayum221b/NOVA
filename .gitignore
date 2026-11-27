@@ -1,0 +1,4 @@
+dist/data/
+dist/test-output/
+dist/test-ui/
+*.tmp
